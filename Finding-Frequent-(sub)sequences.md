@@ -1,4 +1,4 @@
-For finding frequent (sub)sequences the PrefixSpan algorithm by Pei et al. (2004) is used [1]. The algorithm uses the 'divide and conquer' principle, and is partially inspired by the FP-tree structure used to mine sets of unordered items.
+For finding frequent (sub)sequences the PrefixSpan algorithm by Pei et al. (2004) is used (1). The algorithm uses the 'divide and conquer' principle, and is partially inspired by the FP-tree structure used to mine sets of unordered items.
 
 During each iteration, a new prefix is generated based on the current prefix and nodes observed to be frequent in the set of paths. If this prefix is observed in the set of paths it is added to the set of frequent sequences.
 After this, all suffixes of sequences which start with this prefix are then mined recursively, with the suffix of a sequence being everything that follows said prefix. This improves upon the a priori method by foregoing the need to generate candidate sequences during each iteration. A pseudocode representation is given below.
