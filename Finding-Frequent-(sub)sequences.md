@@ -29,3 +29,4 @@ SubProcedure PrefixSpace(prefix, frequent_items, projected_paths, frequent_seque
 
   return frequent_sequences
 SubEndProcedure
+```
