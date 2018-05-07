@@ -1,1 +1,1 @@
-Welcome to the schaapi wiki!
+Welcome to the Schaapi wiki! 🐑
