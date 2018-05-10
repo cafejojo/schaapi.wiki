@@ -32,4 +32,4 @@ SubProcedure PrefixSpace(prefix, frequent_items, projected_paths, frequent_seque
 SubEndProcedure
 ```
 
-[1] B. Goethals, “Frequent set mining”, Data Mining and Knowledge Discovery Handbook, pp. 377–397, 2005
+[1] Pei, J., Han, J., Mortazavi-Asl, B., Wang, J., Pinto, H., Chen, Q., ... & Hsu, M. C. (2004). Mining sequential patterns by pattern-growth: The prefixspan approach. IEEE Transactions on knowledge and data engineering, 16(11), 1424-1440.
