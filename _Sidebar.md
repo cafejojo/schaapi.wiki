@@ -1,6 +1,6 @@
 * [[Home]]
 * Project
-  * [[Tools Setup]]
+  * [[Tool Setup]]
 * Design
   * [[Finding Frequent (Sub)sequences]]
   * [[Soot Class Hierarchy]]
