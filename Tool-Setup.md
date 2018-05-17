@@ -15,4 +15,8 @@ ktlint enforces the Kotlin style guide. You can configure IntelliJ to conform to
 
 ![Enforcing Kotling style guide in IntelliJ](https://user-images.githubusercontent.com/13442533/39429721-146c3db6-4c8c-11e8-9345-b6b04a92762c.png)
 
+Additionally, you should:
+
+* Disable `Kotlin > Wrapping and Braces > Method call arguments > New line after '('`.
+
 ktlint has two tasks: `spotlessCheck` and `spotlessApply`. The former checks that the code conforms to the required style, and the latter changes the code to conform. The `spotlessCheck` is executed as part of `gradle check`, and results in build warnings.
